@@ -1,0 +1,59 @@
+{
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Deal Hunter India"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "https://*.amazon.in/*",
+        "https://*.flipkart.com/*",
+        "https://*.myntra.com/*",
+        "https://*.ajio.com/*",
+        "https://*.meesho.com/*",
+        "https://*.snapdeal.com/*",
+        "https://*.tatacliq.com/*",
+        "https://*.nykaa.com/*",
+        "https://*.jiomart.com/*",
+        "https://*.croma.com/*",
+        "https://*.reliancedigital.in/*",
+        "https://*.vijaysales.com/*"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "One-click 70%+ deals from Indian shopping sites. Press one button; the extension opens filtered sale pages, scans pagination, and collects deals.",
+  "host_permissions": [
+    "https://api.telegram.org/*",
+    "https://api.cuelinks.com/*",
+    "https://*.amazon.in/*",
+    "https://*.flipkart.com/*",
+    "https://*.myntra.com/*",
+    "https://*.ajio.com/*",
+    "https://*.meesho.com/*",
+    "https://*.snapdeal.com/*",
+    "https://*.tatacliq.com/*",
+    "https://*.nykaa.com/*",
+    "https://*.jiomart.com/*",
+    "https://*.croma.com/*",
+    "https://*.reliancedigital.in/*",
+    "https://*.vijaysales.com/*"
+  ],
+  "manifest_version": 3,
+  "name": "Deal Hunter India - 70%+ Offers",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "tabs",
+    "alarms",
+    "notifications"
+  ],
+  "version": "2.2.0",
+  "background": {
+    "service_worker": "background.js"
+  }
+}

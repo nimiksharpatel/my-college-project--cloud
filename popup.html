@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deal Hunter India</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>🔥 Deal Hunter India</h1>
+        <p>v2.2 • Hafte me ek item sirf ek baar</p>
+      </div>
+      <span class="badge">TEST</span>
+    </header>
+
+    <section class="card">
+      <button id="auto" class="primary big">🔥 70%+ Deals Lao</button>
+      <p class="hint">Sirf ye ek button dabao. Extension background me Flipkart, Myntra aur Amazon ke 70%+ discount wale pages scan karega — koi website samne nahi khulegi. Deals yaha list me aayengi, tu apna kaam karte raho.</p>
+      <button id="stop" class="stop" disabled>■ Stop</button>
+      <p id="status" role="status">Ready — button dabao, deals lao.</p>
+      <details>
+        <summary>Advanced settings</summary>
+        <label>Minimum discount %
+          <input id="threshold" type="number" min="1" max="99" value="70">
+        </label>
+        <label>Auto-scroll steps (har page par)
+          <input id="scrollSteps" type="number" min="0" max="30" value="4">
+        </label>
+        <label>Kitne pages scan karne hain? (har category me)
+          <input id="maxPages" type="number" min="1" max="50" value="1">
+        </label>
+        <button id="scan" class="stop" style="background:#eef2ff;color:#1e3a8a">Sirf khula hua page scan karo</button>
+        <button id="debug" class="stop" style="background:#eef2ff;color:#1e3a8a">🧾 Copy Debug Report</button>
+      </details>
+    </section>
+
+    <section class="card">
+      <div class="row between">
+        <h2>Found deals <span id="count">(0)</span></h2>
+        <button id="clear" class="small">Clear</button>
+      </div>
+      <div id="results" class="results">
+        <p class="empty">Abhi koi deal nahi mili.</p>
+      </div>
+      <div class="grid">
+        <button id="copy">Copy All</button>
+        <button id="whatsapp">WhatsApp Share</button>
+        <button id="excel" style="background:#107c41;color:#fff">📊 Excel Download</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>⏰ Roz auto deals</h2>
+      <label style="display:flex;align-items:center;gap:8px">
+        <input id="dailyEnabled" type="checkbox" checked style="width:auto"> Roz auto scan ON
+      </label>
+      <label>Roz kis time deals laani hain?
+        <input id="dailyTime" type="time" value="10:00">
+      </label>
+      <button id="saveDaily" class="telegram">Daily time save karo</button>
+      <button id="testNotification" class="stop" style="background:#eef2ff;color:#1e3a8a">🔔 Test notification bhejo</button>
+      <p id="dailyStatus" class="hint"></p>
+      <p class="hint">Set time par extension khud tab kholkar 70%+ deals laayega aur notification dega. Us time Chrome khula hona chahiye; Chrome band tha to agli baar Chrome khulte hi deals aa jayengi.</p>
+    </section>
+
+    <details class="card">
+      <summary>Telegram auto-send setup</summary>
+      <label>Bot token
+        <input id="botToken" type="password" autocomplete="off" placeholder="BotFather se mila token">
+      </label>
+      <label>Channel / Chat ID
+        <input id="chatId" type="text" autocomplete="off" placeholder="@yourchannel ya -1001234567890">
+      </label>
+      <label>Cuelinks API key (approval ke baad, optional)
+        <input id="cuelinksKey" type="password" autocomplete="off" placeholder="Cuelinks approval ke baad yahan daalna">
+      </label>
+      <div class="grid">
+        <button id="saveTelegram">Save</button>
+        <button id="sendTelegram" class="telegram">Send to Telegram</button>
+      </div>
+      <p class="hint">Token sirf is Chrome me save hota hai. Kisi ko token mat bhejna — chat me bhi nahi. Save karne ke baad roz 10 baje scan hoga, phir har ghante 2 photo deals Telegram par post hongi (din me 20 tak). Cuelinks key daalne par links apne aap affiliate ban jayenge.</p>
+    </details>
+
+    <p class="warning">⚠️ Post karne se pehle price khud check karna — kuch sites MRP badha kar discount bada dikhati hain.</p>
+  </main>
+  <script src="excel.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
