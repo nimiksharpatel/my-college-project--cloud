@@ -3,7 +3,13 @@ on:
   schedule:
     # Har ghante chalega; script khud decide karega scan hai ya sirf post.
     - cron: "5 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      burst:
+        description: "Ek saath kitni deals bhejni hain? (0 = normal auto)"
+        type: choice
+        default: "0"
+        options: ["0", "10", "20"]
 permissions:
   contents: write
 concurrency:
@@ -25,6 +31,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           CUELINKS_KEY: ${{ secrets.CUELINKS_KEY }}
+          BURST_COUNT: ${{ inputs.burst || '0' }}
         run: node index.mjs
       - name: History save karo (duplicate rokne ke liye)
         if: always()
