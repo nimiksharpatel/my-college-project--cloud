@@ -1,0 +1,12 @@
+import assert from "node:assert";
+import { dealKeys, caption, PRESETS, seedHistory } from "./index.mjs";
+const a = { brand: "PUMA", title: "Men Running Shoes Black", discount: 73, salePrice: 1214, mrp: 4499, url: "https://www.flipkart.com/puma-shoes/p/itmABC123?pid=SHO1" };
+const b = { ...a, title: "Men Running Shoes White", salePrice: 999, url: "https://www.flipkart.com/other/p/itmABC123?pid=ZZZ" };
+assert.ok(dealKeys(a).some((k) => dealKeys(b).includes(k)), "price/colour change duplicate pakda jaye");
+assert.ok(caption(a).includes("73% Off: PUMA Men Running Shoes Black at ₹1,214"));
+assert.equal(PRESETS.length, 15);
+const st = { history: [], seeded: false };
+seedHistory(st, [a]);
+assert.equal(st.seeded, true);
+assert.ok(dealKeys(b).some((k) => st.history.map((h) => h.key).includes(k)), "seed ke baad price/colour badli wahi deal repeat na ho");
+console.log("cloud test pass ✅");
