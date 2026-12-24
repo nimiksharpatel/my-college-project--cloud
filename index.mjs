@@ -186,6 +186,36 @@ async function main() {
   if (state.postedDay !== today) { state.postedDay = today; state.postedToday = 0; }
 
   const firstRun = !state.seeded;
+
+  // Burst: nimi khud Run workflow me 10/20 chune to fresh scan karke utni
+  // alag photo post ek saath. History lock pehle, har post ke baad save,
+  // taaki repeat na ho aur aadhi fail ho to bhi bheji hui repeat na ho.
+  const burst = Math.min(20, Math.max(0, Number(process.env.BURST_COUNT || 0) || 0));
+  if (burst > 0 && !firstRun) {
+    const deals = await scan(200);
+    const known = new Set(state.history.map((h) => h.key));
+    for (const d of state.queue) for (const k of dealKeys(d)) known.add(k);
+    const fresh = [];
+    for (const deal of deals) {
+      if (fresh.length >= burst) break;
+      const keys = dealKeys(deal);
+      if (keys.some((k) => known.has(k))) continue;
+      for (const k of keys) { known.add(k); state.history.push({ key: k, at: Date.now() }); }
+      fresh.push(deal);
+    }
+    saveState(state); // lock post se pehle save
+    let sent = 0;
+    for (const deal of fresh) {
+      await postDeal(deal);
+      state.postedToday++; sent++;
+      saveState(state);
+      console.log("Burst posted:", deal.brand, deal.title);
+      await sleep(1500);
+    }
+    console.log(`Burst done: ${sent} deals ek saath bheji, ${deals.length - fresh.length} purani/duplicate skip.`);
+    return;
+  }
+
   const needScan = process.env.FORCE_SCAN === "1" || firstRun || (now.getHours() >= 10 && state.lastScanDate !== today);
   if (needScan) {
     const deals = await scan(firstRun ? 200 : 80);
