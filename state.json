@@ -3491,11 +3491,94 @@
     {
       "key": "name:trybex pure trybex pure cotton round neck sleeveless regular fit innerwear vest for men",
       "at": 1798086197186
+    },
+    {
+      "key": "url:flipkart.com/ml-sewliya-shoes-cleaning-brush-soft-bristle-wet-dry/p/itm97920daedef3a",
+      "at": 1798175702027
+    },
+    {
+      "key": "id:flipkart:itm97920daedef3a",
+      "at": 1798175702027
+    },
+    {
+      "key": "id:pid:bdrhywxw7z2agpjy",
+      "at": 1798175702027
+    },
+    {
+      "key": "name:ml sewliya shoes",
+      "at": 1798175702027
+    },
+    {
+      "key": "url:flipkart.com/shoparam-instant-sneaker-shoe-cleaning-wipes-quickly-removing-dirt-stain-leather-canvas-patent-sports-synthetic-velour-cleaner/p/itmf1c27385ba153",
+      "at": 1798175702027
+    },
+    {
+      "key": "id:flipkart:itmf1c27385ba153",
+      "at": 1798175702027
+    },
+    {
+      "key": "id:pid:spmhfpu7nbq3ysqd",
+      "at": 1798175702027
+    },
+    {
+      "key": "name:shoparam instant",
+      "at": 1798175702027
+    },
+    {
+      "key": "url:flipkart.com/sahaj-enterprise-shoes-wipes-cleaner-shoe-dusting-remover-cleaning-quick-leather-synthetic-canvas-sports/p/itm78ac4fede2381",
+      "at": 1798175702028
+    },
+    {
+      "key": "id:flipkart:itm78ac4fede2381",
+      "at": 1798175702028
+    },
+    {
+      "key": "id:pid:spmgxfytu84wkauv",
+      "at": 1798175702028
+    },
+    {
+      "key": "name:sahaj enterprise",
+      "at": 1798175702028
+    },
+    {
+      "key": "url:flipkart.com/moxtiza-shoe-cleaner-wipes-quickly-remove-dirt-stains-80-wipes-sports/p/itm4cbe0ff2086d6",
+      "at": 1798175702028
+    },
+    {
+      "key": "id:flipkart:itm4cbe0ff2086d6",
+      "at": 1798175702028
+    },
+    {
+      "key": "id:pid:spmgpwcjg6tckfy9",
+      "at": 1798175702028
+    },
+    {
+      "key": "name:moxtiza shoe",
+      "at": 1798175702028
     }
   ],
-  "lastScanDate": "Thu Dec 24 2026",
+  "lastScanDate": "Fri Dec 25 2026",
   "postedDay": "Fri Dec 25 2026",
-  "postedToday": 0,
-  "queue": [],
+  "postedToday": 2,
+  "queue": [
+    {
+      "brand": "Sahaj",
+      "title": "Enterprise",
+      "url": "https://www.flipkart.com/sahaj-enterprise-shoes-wipes-cleaner-shoe-dusting-remover-cleaning-quick-leather-synthetic-canvas-sports/p/itm78ac4fede2381?pid=SPMGXFYTU84WKAUV&lid=LSTSPMGXFYTU84WKAUVMFERQC&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_17&otracker=browse&fm=organic&iid=5acee579-33ea-4990-acf4-d73b923ae488.SPMGXFYTU84WKAUV.SEARCH&ppt=None&ppn=None&ssid=2zxofi26740000001798175674695",
+      "discount": 100,
+      "salePrice": 52,
+      "mrp": 49989,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-shoe-polish-cream/2/b/e/100-portable-sneakers-cleaner-shoe-wipes-of-30-pcs-premium-original-imagtnr3yuycqzm2.jpeg?q=70"
+    },
+    {
+      "brand": "Moxtiza",
+      "title": "Shoe",
+      "url": "https://www.flipkart.com/moxtiza-shoe-cleaner-wipes-quickly-remove-dirt-stains-80-wipes-sports/p/itm4cbe0ff2086d6?pid=SPMGPWCJG6TCKFY9&lid=LSTSPMGPWCJG6TCKFY9MSTOT1&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_25&otracker=browse&fm=organic&iid=5acee579-33ea-4990-acf4-d73b923ae488.SPMGPWCJG6TCKFY9.SEARCH&ppt=None&ppn=None&ssid=2zxofi26740000001798175674695",
+      "discount": 100,
+      "salePrice": 54,
+      "mrp": 49989,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/m/2/r/1-shoe-cleaner-wipes-shoe-wipes-quickly-remove-dirt-stains-original-imagpwcjjhgt7gnf.jpeg?q=70"
+    }
+  ],
   "seeded": true
 }
