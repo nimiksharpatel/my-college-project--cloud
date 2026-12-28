@@ -3939,30 +3939,44 @@
     {
       "key": "name:digihub shoe",
       "at": 1798360227881
+    },
+    {
+      "key": "url:flipkart.com/towino-protection-guards-sneakers-air-force-1-pairs-pu-toe-regular-shoe-insole/p/itme47d5fff86bbe",
+      "at": 1798444394291
+    },
+    {
+      "key": "id:flipkart:itme47d5fff86bbe",
+      "at": 1798444394291
+    },
+    {
+      "key": "id:pid:isegmfzanaxbbhpc",
+      "at": 1798444394291
+    },
+    {
+      "key": "name:currently unavailable towino protection",
+      "at": 1798444394291
+    },
+    {
+      "key": "url:flipkart.com/budieggs-sneaker-wipes-instant-shoe-cleaner-quick-dirt-stain-removal-canvas-leather-patent-sports-synthetic-leather/p/itm14948f898046d",
+      "at": 1798444394292
+    },
+    {
+      "key": "id:flipkart:itm14948f898046d",
+      "at": 1798444394292
+    },
+    {
+      "key": "id:pid:spmhczerzp3f57ft",
+      "at": 1798444394292
+    },
+    {
+      "key": "name:budieggs sneaker",
+      "at": 1798444394292
     }
   ],
-  "lastScanDate": "Sun Dec 27 2026",
+  "lastScanDate": "Mon Dec 28 2026",
   "postedDay": "Mon Dec 28 2026",
-  "postedToday": 0,
+  "postedToday": 2,
   "queue": [
-    {
-      "brand": "RTC ROYAL",
-      "title": "Flats",
-      "url": "https://www.flipkart.com/rtc-royal-trading-company-women-flats/p/itm02cf524a10d12?pid=SNDH4W8R2CGKX8QQ&lid=LSTSNDH4W8R2CGKX8QQBBNS3E&marketplace=FLIPKART&store=osp%2Fiko&srno=b_1_13&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SNDH4W8R2CGKX8QQ.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 144,
-      "mrp": 89983,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/c/j/e/7-na009bk-12-rtc-royal-trading-company-black-original-imah4w8q4r4fybz8.jpeg?q=70"
-    },
-    {
-      "brand": "PZ MIR",
-      "title": "Flats",
-      "url": "https://www.flipkart.com/pz-mir-women-flats/p/itmb4a2e3d1c50b3?pid=SNDHQFWZ4X24FQKC&lid=LSTSNDHQFWZ4X24FQKCFITN0U&marketplace=FLIPKART&store=osp%2Fiko&srno=b_1_19&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SNDHQFWZ4X24FQKC.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 162,
-      "mrp": 99983,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/y/m/c/5-102-5-pz-mir-black-original-imahqfwnvwvz6qvh.jpeg?q=70"
-    },
     {
       "brand": "FitFusion",
       "title": "Women",
@@ -4106,6 +4120,24 @@
       "salePrice": 57,
       "mrp": 24977,
       "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/brush-duster-shiner/o/p/q/5-shoe-cleaning-wipes-1-stain-remover-digihub-original-imahdattpjgj8dhe.jpeg?q=70"
+    },
+    {
+      "brand": "Currently unavailable",
+      "title": "TOWINO Protection",
+      "url": "https://www.flipkart.com/towino-protection-guards-sneakers-air-force-1-pairs-pu-toe-regular-shoe-insole/p/itme47d5fff86bbe?pid=ISEGMFZANAXBBHPC&store=osp%2Fcil&srno=b_1_5&otracker=browse&fm=organic&iid=c9e9352f-de25-4ec6-87bc-01955aa96482.ISEGMFZANAXBBHPC.SEARCH&ppt=None&ppn=None&ssid=4qvknxixzk0000001798444340363&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 39987,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-insole/l/u/1/7-11-no-shoes-protection-guards-for-sneakers-air-force-1-pairs-resized-original-imahhxy6cg7zajgh.jpeg?q=70"
+    },
+    {
+      "brand": "Budieggs",
+      "title": "Sneaker",
+      "url": "https://www.flipkart.com/budieggs-sneaker-wipes-instant-shoe-cleaner-quick-dirt-stain-removal-canvas-leather-patent-sports-synthetic-leather/p/itm14948f898046d?pid=SPMHCZERZP3F57FT&lid=LSTSPMHCZERZP3F57FTSR761J&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_7&otracker=browse&fm=organic&iid=c9e9352f-de25-4ec6-87bc-01955aa96482.SPMHCZERZP3F57FT.SEARCH&ppt=None&ppn=None&ssid=4qvknxixzk0000001798444340363&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 39987,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/i/m/c/499-shoe-wipes-wipes-pack-of-4-30-wipes-instant-cleaner-shoe30-4-original-imagxpeezjuygrjd.jpeg?q=70"
     }
   ],
   "seeded": true
