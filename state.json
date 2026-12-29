@@ -3971,30 +3971,44 @@
     {
       "key": "name:budieggs sneaker",
       "at": 1798444394292
+    },
+    {
+      "key": "url:flipkart.com/fexmy-shoe-wipes-sneaker-instant-cleaner-cleaning-canvas-leather-sports-synthetic-leather/p/itmb810d20f84555",
+      "at": 1798540761490
+    },
+    {
+      "key": "id:flipkart:itmb810d20f84555",
+      "at": 1798540761490
+    },
+    {
+      "key": "id:pid:spmgthqkhdgtrhhz",
+      "at": 1798540761490
+    },
+    {
+      "key": "name:fexmy shoe wipes",
+      "at": 1798540761490
+    },
+    {
+      "key": "url:flipkart.com/r-c-online-shoe-wet-wipes-1-pack-80-pcs-instant-sneaker-cleaner-cleaning-canvas-sports-leather/p/itm9d1f85b153755",
+      "at": 1798540761490
+    },
+    {
+      "key": "id:flipkart:itm9d1f85b153755",
+      "at": 1798540761490
+    },
+    {
+      "key": "id:pid:spmha625bddssnga",
+      "at": 1798540761490
+    },
+    {
+      "key": "name:r c shoe",
+      "at": 1798540761490
     }
   ],
-  "lastScanDate": "Mon Dec 28 2026",
+  "lastScanDate": "Tue Dec 29 2026",
   "postedDay": "Tue Dec 29 2026",
-  "postedToday": 0,
+  "postedToday": 2,
   "queue": [
-    {
-      "brand": "FitFusion",
-      "title": "Women",
-      "url": "https://www.flipkart.com/fitfusion-women-bellies/p/itmdc604986f2e9b?pid=SHOGW8ZQUZ9MHX7Y&lid=LSTSHOGW8ZQUZ9MHX7YXT0PG9&marketplace=FLIPKART&store=osp%2Fiko&srno=b_1_20&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SHOGW8ZQUZ9MHX7Y.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 165,
-      "mrp": 99983,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe/s/s/r/-original-imahftsgmrdkyrdp.jpeg?q=70"
-    },
-    {
-      "brand": "NH2 Women",
-      "title": "Casual",
-      "url": "https://www.flipkart.com/nh2-women-casual/p/itmacd12513c59bd?pid=SNDHTQU4CNHTP7SQ&lid=LSTSNDHTQU4CNHTP7SQQHK6GY&marketplace=FLIPKART&store=osp%2Fiko&srno=b_1_21&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SNDHTQU4CNHTP7SQ.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 167,
-      "mrp": 99983,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/i/e/k/4-32-4-0-nh2-peach-original-imahtqsehzzzzsr2.jpeg?q=70"
-    },
     {
       "brand": "zadzed",
       "title": "Women",
@@ -4138,6 +4152,24 @@
       "salePrice": 50,
       "mrp": 39987,
       "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/i/m/c/499-shoe-wipes-wipes-pack-of-4-30-wipes-instant-cleaner-shoe30-4-original-imagxpeezjuygrjd.jpeg?q=70"
+    },
+    {
+      "brand": "FEXMY Shoe",
+      "title": "Wipes",
+      "url": "https://www.flipkart.com/fexmy-shoe-wipes-sneaker-instant-cleaner-cleaning-canvas-leather-sports-synthetic-leather/p/itmb810d20f84555?pid=SPMGTHQKHDGTRHHZ&lid=LSTSPMGTHQKHDGTRHHZV7N8B1&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_9&otracker=browse&fm=organic&iid=8ad38262-673b-4252-8d34-603f47c9b253.SPMGTHQKHDGTRHHZ.SEARCH&ppt=None&ppn=None&ssid=r9cd493r400000001798540706520&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 34785,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-shoe-polish-cream/y/i/k/100-shoe-cleaner-wipes-shiner-cleaner-quick-wipes-pack-of-1-original-imagsky9hszfyyk5.jpeg?q=70"
+    },
+    {
+      "brand": "R C",
+      "title": "Shoe",
+      "url": "https://www.flipkart.com/r-c-online-shoe-wet-wipes-1-pack-80-pcs-instant-sneaker-cleaner-cleaning-canvas-sports-leather/p/itm9d1f85b153755?pid=SPMHA625BDDSSNGA&lid=LSTSPMHA625BDDSSNGAXTYUI0&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_12&otracker=browse&fm=organic&iid=8ad38262-673b-4252-8d34-603f47c9b253.SPMHA625BDDSSNGA.SEARCH&ppt=None&ppn=None&ssid=r9cd493r400000001798540706520&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 49989,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/c/p/4/80-shoe-wet-wipes-1-pack-of-80-pcs-instant-sneaker-cleaner-shoe-original-imahc48wzukwyzas.jpeg?q=70"
     }
   ],
   "seeded": true
