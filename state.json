@@ -4003,30 +4003,44 @@
     {
       "key": "name:r c shoe",
       "at": 1798540761490
+    },
+    {
+      "key": "url:flipkart.com/kriva-export-multifunctional-shoe-brush-liquid-box-soft-fur-cleaning-long-handle-press/p/itme91a835591d81",
+      "at": 1798616683390
+    },
+    {
+      "key": "id:flipkart:itme91a835591d81",
+      "at": 1798616683390
+    },
+    {
+      "key": "id:pid:bdrgxw5ytpztrmwx",
+      "at": 1798616683390
+    },
+    {
+      "key": "name:kriva export",
+      "at": 1798616683390
+    },
+    {
+      "key": "url:flipkart.com/citycart-shoe-cleaning-brush-handle-scrubbing-reusable/p/itmf4f84e7f9e909",
+      "at": 1798616683391
+    },
+    {
+      "key": "id:flipkart:itmf4f84e7f9e909",
+      "at": 1798616683391
+    },
+    {
+      "key": "id:pid:bdrh3aczhfyetghf",
+      "at": 1798616683391
+    },
+    {
+      "key": "name:citycart shoe cleaning",
+      "at": 1798616683391
     }
   ],
-  "lastScanDate": "Tue Dec 29 2026",
+  "lastScanDate": "Wed Dec 30 2026",
   "postedDay": "Wed Dec 30 2026",
-  "postedToday": 0,
+  "postedToday": 2,
   "queue": [
-    {
-      "brand": "zadzed",
-      "title": "Women",
-      "url": "https://www.flipkart.com/zadzed-women-flats/p/itm64a114fd82a38?pid=SNDGTHGUSJCU6BHZ&lid=LSTSNDGTHGUSJCU6BHZKOF0QH&marketplace=FLIPKART&store=osp%2Fiko&srno=b_1_22&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SNDGTHGUSJCU6BHZ.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 167,
-      "mrp": 99983,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/sandal/l/c/6/7-fukni101-7-zadzed-cream-original-imaheph7ngy2fpgx.jpeg?q=70"
-    },
-    {
-      "brand": "Currently unavailable",
-      "title": "CHALGATI Women",
-      "url": "https://www.flipkart.com/chalgati-women-slippers/p/itm69526ebacada3?pid=SFFHS3QBGRZGHXJY&store=osp%2Fiko&srno=b_1_25&otracker=browse&fm=organic&iid=9e14707d-8104-46df-a1af-856fdf823b65.SFFHS3QBGRZGHXJY.SEARCH&ppt=browse&ppn=browse&ssid=ecr745yu6o0000001798262013749&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 168,
-      "mrp": 99982,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/slipper-flip-flop/o/m/b/6-90-thong-fur-05-maroon-6-wolvesden-maroon-original-imah5f32ttzme3zk.jpeg?q=70"
-    },
     {
       "brand": "Beauty",
       "title": "Walk punjabi juti",
@@ -4170,6 +4184,24 @@
       "salePrice": 50,
       "mrp": 49989,
       "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/c/p/4/80-shoe-wet-wipes-1-pack-of-80-pcs-instant-sneaker-cleaner-shoe-original-imahc48wzukwyzas.jpeg?q=70"
+    },
+    {
+      "brand": "Kriva",
+      "title": "Export",
+      "url": "https://www.flipkart.com/kriva-export-multifunctional-shoe-brush-liquid-box-soft-fur-cleaning-long-handle-press/p/itme91a835591d81?pid=BDRGXW5YTPZTRMWX&lid=LSTBDRGXW5YTPZTRMWXF7FN41&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_2&otracker=browse&fm=organic&iid=1bb8a772-2b60-4b69-b913-6b3e2e639f69.BDRGXW5YTPZTRMWX.SEARCH&ppt=None&ppn=None&ssid=257hm671a80000001798616647708&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 44,
+      "mrp": 39988,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/brush-duster-shiner/m/x/g/7-345-multifunctional-shoe-brush-with-liquid-box-soft-fur-original-imagxw5yzgugx3dm.jpeg?q=70"
+    },
+    {
+      "brand": "CITYCART Shoe",
+      "title": "Cleaning",
+      "url": "https://www.flipkart.com/citycart-shoe-cleaning-brush-handle-scrubbing-reusable/p/itmf4f84e7f9e909?pid=BDRH3ACZHFYETGHF&lid=LSTBDRH3ACZHFYETGHFLBVEYF&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_17&otracker=browse&fm=organic&iid=1bb8a772-2b60-4b69-b913-6b3e2e639f69.BDRH3ACZHFYETGHF.SEARCH&ppt=None&ppn=None&ssid=257hm671a80000001798616647708&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 50090,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/brush-duster-shiner/d/c/y/6-shoe-brush-for-leather-shoes-cleaning-polish-kit-shine-care-original-imah32pzrezgyuvv.jpeg?q=70"
     }
   ],
   "seeded": true
