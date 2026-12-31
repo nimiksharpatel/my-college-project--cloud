@@ -579,26 +579,8 @@
   ],
   "lastScanDate": "Thu Dec 31 2026",
   "postedDay": "Thu Dec 31 2026",
-  "postedToday": 4,
+  "postedToday": 6,
   "queue": [
-    {
-      "brand": "dashzone",
-      "title": "Men Printed Round Neck Polyester Grey T-Shirt",
-      "url": "https://www.flipkart.com/dashzone-printed-men-round-neck-grey-t-shirt/p/itmdbd19e949269a?pid=TSHHHBY37CF95U9R&lid=LSTTSHHHBY37CF95U9RYV0FJ9&marketplace=FLIPKART&store=clo%2Fash%2Fank%2Fedy&srno=b_1_7&otracker=browse&fm=organic&iid=3d8278dc-688f-4544-831a-a93a800c3a6d.TSHHHBY37CF95U9R.SEARCH&ppt=browse&ppn=browse&ssid=6z5n21pdz40000001798262031981&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 104,
-      "mrp": 99989,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/g/d/h/m-new-design-tshirt-1-dashzone-resized-original-imahhby3znwj3dkd.jpeg?q=70"
-    },
-    {
-      "brand": "TDFASHIONNS Men",
-      "title": "Solid",
-      "url": "https://www.flipkart.com/tdfashionns-solid-men-round-neck-white-t-shirt/p/itm318d07a97f008?pid=TSHHGMGWV2VGJ8WT&lid=LSTTSHHGMGWV2VGJ8WTQZWPGX&marketplace=FLIPKART&store=clo%2Fash%2Fank%2Fedy&srno=b_1_8&otracker=browse&fm=organic&iid=3d8278dc-688f-4544-831a-a93a800c3a6d.TSHHGMGWV2VGJ8WT.SEARCH&ppt=browse&ppn=browse&ssid=6z5n21pdz40000001798262031981&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 113,
-      "mrp": 89987,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/a/n/k/xl-plane-white-t-shirt-tdfashionns-original-imahgmgvhaumh38s.jpeg?q=70"
-    },
     {
       "brand": "Magrechee",
       "title": "Men Solid Round Neck Cotton Blend Black T-Shirt",
@@ -726,5 +708,7 @@
       "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-spray/f/1/h/80-shoe-sneaker-cleaning-wipes-80-instant-dirt-dust-stain-resized-original-imahhhahsmy2xucy.jpeg?q=70"
     }
   ],
-  "seeded": true
+  "seeded": true,
+  "lastPollDate": "Thu Dec 31 2026",
+  "pollIndex": 1
 }
