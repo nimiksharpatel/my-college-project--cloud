@@ -6,6 +6,7 @@ import fs from "node:fs";
 const BOT_TOKEN = process.env.BOT_TOKEN;
 const CHAT_ID = process.env.CHAT_ID;
 const CUELINKS_KEY = process.env.CUELINKS_KEY || "";
+const EARNKARO_API_KEY = process.env.EARNKARO_API_KEY || "";
 const STATE_FILE = new URL("./state.json", import.meta.url);
 
 const DISCOUNT_FACET = "p%5B%5D=facets.discount_range_v1%255B%255D%3D70%2525%2Bor%2Bmore";
@@ -81,19 +82,51 @@ function saveState(s) { fs.writeFileSync(STATE_FILE, JSON.stringify(s, null, 2))
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function istNow() { return new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" })); }
 
-async function affiliateLink(url) {
-  if (!CUELINKS_KEY) return url;
+// EarnKaro (EK Affiliaters Developer API): Flipkart/Myntra deal ko Profit
+// Link me badlo. convert_only hai, ye kuch post nahi karta, sirf link deta hai.
+export async function earnkaroLink(url, key = EARNKARO_API_KEY, fetchFn = fetch) {
+  if (!key) return null;
   try {
-    const r = await fetch("https://api.cuelinks.com/links/convert", {
+    const r = await fetchFn("https://ekaro-api.affiliaters.in/api/converter/public", {
       method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${CUELINKS_KEY}` },
-      body: JSON.stringify({ url }),
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ deal: url, convert_option: "convert_only" }),
     });
+    if (!r.ok) return null;
     const d = await r.json();
-    return d?.short_url || d?.shortUrl || d?.link || url;
-  } catch { return url; }
+    if (!d?.success || !d?.data) return null;
+    const converted = String(d.data).match(/https?:\/\/\S+/)?.[0]?.replace(/[)\].,]+$/, "");
+    return converted && converted !== url ? converted : null;
+  } catch { return null; }
 }
 
+// Cuelinks: Amazon/Myntra link ko affiliate short link me badlo.
+// Key na ho, campaign approved na ho, ya API fail ho to null, deal rukegi nahi.
+// affiliated=false wala link commission nahi deta, isliye use post nahi karte.
+export async function cuelinksLink(url, key = CUELINKS_KEY, fetchFn = fetch) {
+  if (!key) return null;
+  try {
+    const r = await fetchFn("https://developers.cuelinks.com/pub_api/v3/links/convert", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: `Token ${key}` },
+      body: JSON.stringify({ url, shorten: true }),
+    });
+    if (!r.ok) return null;
+    const body = await r.json();
+    const d = body?.data || body;
+    if (d?.affiliated === false) return null;
+    return d?.short_url || d?.tracking_url || null;
+  } catch { return null; }
+}
+
+// Pehle EarnKaro (Flipkart yahi se hoga, Cuelinks par Flipkart paused hai),
+// phir Cuelinks (Amazon), dono fail to normal link. Deal kabhi rukegi nahi.
+export async function affiliateLink(url, opts = {}) {
+  const fetchFn = opts.fetchFn || fetch;
+  return (await earnkaroLink(url, opts.earnkaroKey ?? EARNKARO_API_KEY, fetchFn))
+    || (await cuelinksLink(url, opts.cuelinksKey ?? CUELINKS_KEY, fetchFn))
+    || url;
+}
 async function postDeal(deal) {
   const text = caption(deal, await affiliateLink(deal.url));
   if (deal.image) {
