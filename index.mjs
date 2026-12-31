@@ -311,6 +311,9 @@ async function main() {
   let sent = 0;
   const hour = now.getHours();
   if (hour < 10 || hour >= 20) { saveState(state); console.log(`Post window (10-20 IST) ke bahar hai, queue me ${state.queue.length} baaki.`); return; }
+  if (hour >= 11 && pollDue(state.lastPollDate, today)) {
+    try { await sendPoll(state, today); } catch (e) { console.log("Poll nahi gaya:", e.message); }
+  }
   while (sent < 2 && state.queue.length && state.postedToday < 20) {
     const deal = state.queue[0];
     await postDeal(deal);
