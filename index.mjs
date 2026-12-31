@@ -76,7 +76,7 @@ export function seedHistory(state, deals, at = Date.now()) {
 
 function loadState() {
   try { return JSON.parse(fs.readFileSync(STATE_FILE, "utf8")); }
-  catch { return { queue: [], history: [], lastScanDate: "", postedDay: "", postedToday: 0, seeded: false }; }
+  catch { return { queue: [], history: [], lastScanDate: "", postedDay: "", postedToday: 0, seeded: false, lastPollDate: "", pollIndex: 0 }; }
 }
 function saveState(s) { fs.writeFileSync(STATE_FILE, JSON.stringify(s, null, 2)); }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -207,6 +207,32 @@ async function scan(limit = 80) {
   }
   await browser.close();
   return [...byUrl.values()].sort((a, b) => b.discount - a.discount);
+}
+
+// Har 3 din me ek poll, taaki inactive audience jawab de aur active ho.
+export const POLLS = [
+  { question: "Aapko kiski deals sabse zyada chahiye? 🔥", options: ["👟 Shoes", "👕 Kapde / Fashion", "⌚ Watch / Sunglasses", "🎒 Bag / Gadgets"] },
+  { question: "Deal kitne rupaye tak ki best lagti hai? 💰", options: ["₹299 ke neeche", "₹300 - ₹499", "₹500 - ₹999", "₹1000+ chalega"] },
+  { question: "Kis site ki deals zyada bheju? 🛍️", options: ["Flipkart", "Amazon", "Myntra", "Teeno chalegi"] },
+  { question: "Deals kis time par dekhte ho? ⏰", options: ["Subah 10-12", "Dopahar 12-4", "Shaam 4-8", "Raat 8 ke baad"] },
+];
+export function pollDue(lastPollDate, today) {
+  if (!lastPollDate) return true;
+  const days = (Date.parse(today) - Date.parse(lastPollDate)) / 86400000;
+  return days >= 3;
+}
+async function sendPoll(state, today) {
+  const poll = POLLS[(state.pollIndex || 0) % POLLS.length];
+  const r = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendPoll`, {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ chat_id: CHAT_ID, question: poll.question, options: poll.options, is_anonymous: true }),
+  });
+  const d = await r.json().catch(() => ({}));
+  if (!d.ok) throw new Error(d.description || "poll fail");
+  state.lastPollDate = today;
+  state.pollIndex = ((state.pollIndex || 0) + 1) % POLLS.length;
+  saveState(state);
+  console.log("Poll bhej diya:", poll.question);
 }
 
 async function main() {
