@@ -31,6 +31,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           CUELINKS_KEY: ${{ secrets.CUELINKS_KEY }}
+          EARNKARO_API_KEY: ${{ secrets.EARNKARO_API_KEY }}
           BURST_COUNT: ${{ inputs.burst || '0' }}
         run: node index.mjs
       - name: History save karo (duplicate rokne ke liye)
