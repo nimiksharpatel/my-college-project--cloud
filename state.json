@@ -1,70 +1,6 @@
 {
   "history": [
     {
-      "key": "url:flipkart.com/ml-sewliya-shoes-cleaning-brush-soft-bristle-wet-dry/p/itm97920daedef3a",
-      "at": 1798175702027
-    },
-    {
-      "key": "id:flipkart:itm97920daedef3a",
-      "at": 1798175702027
-    },
-    {
-      "key": "id:pid:bdrhywxw7z2agpjy",
-      "at": 1798175702027
-    },
-    {
-      "key": "name:ml sewliya shoes",
-      "at": 1798175702027
-    },
-    {
-      "key": "url:flipkart.com/shoparam-instant-sneaker-shoe-cleaning-wipes-quickly-removing-dirt-stain-leather-canvas-patent-sports-synthetic-velour-cleaner/p/itmf1c27385ba153",
-      "at": 1798175702027
-    },
-    {
-      "key": "id:flipkart:itmf1c27385ba153",
-      "at": 1798175702027
-    },
-    {
-      "key": "id:pid:spmhfpu7nbq3ysqd",
-      "at": 1798175702027
-    },
-    {
-      "key": "name:shoparam instant",
-      "at": 1798175702027
-    },
-    {
-      "key": "url:flipkart.com/sahaj-enterprise-shoes-wipes-cleaner-shoe-dusting-remover-cleaning-quick-leather-synthetic-canvas-sports/p/itm78ac4fede2381",
-      "at": 1798175702028
-    },
-    {
-      "key": "id:flipkart:itm78ac4fede2381",
-      "at": 1798175702028
-    },
-    {
-      "key": "id:pid:spmgxfytu84wkauv",
-      "at": 1798175702028
-    },
-    {
-      "key": "name:sahaj enterprise",
-      "at": 1798175702028
-    },
-    {
-      "key": "url:flipkart.com/moxtiza-shoe-cleaner-wipes-quickly-remove-dirt-stains-80-wipes-sports/p/itm4cbe0ff2086d6",
-      "at": 1798175702028
-    },
-    {
-      "key": "id:flipkart:itm4cbe0ff2086d6",
-      "at": 1798175702028
-    },
-    {
-      "key": "id:pid:spmgpwcjg6tckfy9",
-      "at": 1798175702028
-    },
-    {
-      "key": "name:moxtiza shoe",
-      "at": 1798175702028
-    },
-    {
       "key": "url:flipkart.com/inayat-ventures-shoe-wet-wipes-disposable-travel-portable-canvas-leather-sports-cleaner-synthetic-patent-leather/p/itmce517ff7c3bf4",
       "at": 1798262040589
     },
@@ -575,30 +511,140 @@
     {
       "key": "name:shigoshree shoe cleaner 80 wipes",
       "at": 1798698324995
+    },
+    {
+      "key": "url:flipkart.com/sahaj-enterprise-shoes-shine-wipes-shoe-cleaner-leather-sports-synthetic-patent-canvas/p/itmba5ac04bbf030",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itmba5ac04bbf030",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:spmgxgmtzcuzrmzd",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:sahaj enterprise",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/komrid-shoe-cleaning-brush-soap-dispenser-laundry-scrub-brushes/p/itmc1579d5ce7fb3",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itmc1579d5ce7fb3",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:bdrgx479hkufcyav",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:komrid shoe cleaning",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/shoparam-instant-sneaker-shoe-cleaning-wipes-quickly-removing-dirt-stain-leather-canvas-patent-sports-synthetic-velour-cleaner/p/itmf1c27385ba153",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itmf1c27385ba153",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:spmhfpu7nbq3ysqd",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:shoparam instant",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/searegal-soap-dispensing-cleaning-brush-cleaner-conditioner/p/itm696fb5b402646",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itm696fb5b402646",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:bdrgueh4qphunfgp",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:searegal soap",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/budieggs-shoe-cleaner-wipes-all-shoes-1-pack-80-pcs-canvas-leather-patent-sports-synthetic-leather-cleaner/p/itmba1c63b35b845",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itmba1c63b35b845",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:spmhczdjtgfxfnzw",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:budieggs shoe",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/moxtiza-natural-sneaker-shoe-cleaner-wipes-1-packs-80-sports/p/itm53372b360359a",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:flipkart:itm53372b360359a",
+      "at": 1798790323287
+    },
+    {
+      "key": "id:pid:spmgpyc7bhktm3je",
+      "at": 1798790323287
+    },
+    {
+      "key": "name:moxtiza natural",
+      "at": 1798790323287
+    },
+    {
+      "key": "url:flipkart.com/budieggs-portable-sneakers-cleaner-shoe-wipes-quickly-remove-dirt-stains-canvas-leather-patent-synthetic-sports/p/itmbb5a4397c2ed1",
+      "at": 1798790323288
+    },
+    {
+      "key": "id:flipkart:itmbb5a4397c2ed1",
+      "at": 1798790323288
+    },
+    {
+      "key": "id:pid:spmhczeew2gtxpw7",
+      "at": 1798790323288
+    },
+    {
+      "key": "name:budieggs portable",
+      "at": 1798790323288
+    },
+    {
+      "key": "url:flipkart.com/shrisakumbh-natural-sneaker-shoe-cleaner-wet-wipes-shoes-white/p/itmbc2bcbf6f1342",
+      "at": 1798790323288
+    },
+    {
+      "key": "id:flipkart:itmbc2bcbf6f1342",
+      "at": 1798790323288
+    },
+    {
+      "key": "id:pid:bdrhcjt9fpdkfggh",
+      "at": 1798790323288
+    },
+    {
+      "key": "name:shrisakumbh natural",
+      "at": 1798790323288
     }
   ],
-  "lastScanDate": "Thu Dec 31 2026",
+  "lastScanDate": "Fri Jan 01 2027",
   "postedDay": "Fri Jan 01 2027",
-  "postedToday": 0,
+  "postedToday": 2,
   "queue": [
-    {
-      "brand": "STARPICK Sneaker",
-      "title": "Shoe",
-      "url": "https://www.flipkart.com/starpick-sneaker-shoe-wipes-shoes-quick-remove-dirt-stain-cleaner/p/itm8ffa6523f14be?pid=SSPHZM8JGQZAJN5N&lid=LSTSSPHZM8JGQZAJN5NUU6XUC&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_7&otracker=browse&fm=organic&iid=24837adc-6a3f-4363-95c4-83a13a1e3c43.SSPHZM8JGQZAJN5N.SEARCH&ppt=None&ppn=None&ssid=hezznsf78w0000001798360173737&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 55,
-      "mrp": 49988,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-spray/g/z/t/160-sneaker-shoe-wipes-for-shoes-quick-remove-dirt-stain-cleaner-original-imahzm89khynshzv.jpeg?q=70"
-    },
-    {
-      "brand": "WORLDGLOBAL Quick",
-      "title": "Shoe",
-      "url": "https://www.flipkart.com/worldglobal-quick-shoe-cleaning-wipes-pack-1-80-pcs/p/itm94d0a59d30e58?pid=SSPHKWZSSABVRWBX&lid=LSTSSPHKWZSSABVRWBX6MRP51&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_8&otracker=browse&fm=organic&iid=24837adc-6a3f-4363-95c4-83a13a1e3c43.SSPHKWZSSABVRWBX.SEARCH&ppt=None&ppn=None&ssid=hezznsf78w0000001798360173737&ov_redirect=true",
-      "discount": 100,
-      "salePrice": 56,
-      "mrp": 59590,
-      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/h/b/c/100-natural-sneaker-shoe-cleaner-wipes-1-packs-of-80-portable-original-imahhjskehetawzz.jpeg?q=70"
-    },
     {
       "brand": "TAKSHVIE Shoes",
       "title": "Wipes ₹57₹49988% off",
@@ -688,6 +734,78 @@
       "salePrice": 44,
       "mrp": 39988,
       "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-spray/f/1/h/80-shoe-sneaker-cleaning-wipes-80-instant-dirt-dust-stain-resized-original-imahhhahsmy2xucy.jpeg?q=70"
+    },
+    {
+      "brand": "Sahaj",
+      "title": "Enterprise",
+      "url": "https://www.flipkart.com/sahaj-enterprise-shoes-shine-wipes-shoe-cleaner-leather-sports-synthetic-patent-canvas/p/itmba5ac04bbf030?pid=SPMGXGMTZCUZRMZD&lid=LSTSPMGXGMTZCUZRMZDEQQ6S8&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_2&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.SPMGXGMTZCUZRMZD.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 44,
+      "mrp": 43089,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/home-cleaning-set/7/k/m/sneaker-wipes-shoe-wipes-1-pack-of-80-pcs-instant-sneaker-resized-original-imagqz9u747hgwgg.jpeg?q=70"
+    },
+    {
+      "brand": "KOMRID Shoe",
+      "title": "Cleaning",
+      "url": "https://www.flipkart.com/komrid-shoe-cleaning-brush-soap-dispenser-laundry-scrub-brushes/p/itmc1579d5ce7fb3?pid=BDRGX479HKUFCYAV&lid=LSTBDRGX479HKUFCYAVMNAOWM&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_4&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.BDRGX479HKUFCYAV.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 44,
+      "mrp": 39988,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/brush-duster-shiner/l/m/m/6-shoe-cleaning-brush-with-soap-dispenser-shoe-laundry-brush-original-imagx479qguhk6re.jpeg?q=70"
+    },
+    {
+      "brand": "shoparam",
+      "title": "Instant",
+      "url": "https://www.flipkart.com/shoparam-instant-sneaker-shoe-cleaning-wipes-quickly-removing-dirt-stain-leather-canvas-patent-sports-synthetic-velour-cleaner/p/itmf1c27385ba153?pid=SPMHFPU7NBQ3YSQD&lid=LSTSPMHFPU7NBQ3YSQDFFFDIA&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_6&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.SPMHFPU7NBQ3YSQD.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 45,
+      "mrp": 29984,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/f/8/n/0-instant-sneaker-shoe-cleaning-wipes-for-quickly-removing-dirt-original-imah3gyzptudtn7h.jpeg?q=70"
+    },
+    {
+      "brand": "SeaRegal",
+      "title": "Soap",
+      "url": "https://www.flipkart.com/searegal-soap-dispensing-cleaning-brush-cleaner-conditioner/p/itm696fb5b402646?pid=BDRGUEH4QPHUNFGP&lid=LSTBDRGUEH4QPHUNFGP7GWDCN&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_7&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.BDRGUEH4QPHUNFGP.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 45,
+      "mrp": 40088,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/brush-duster-shiner/i/t/l/100-soap-dispensing-cleaning-brush-1-cleaner-conditioner-original-imagueh4dxh6wdyf.jpeg?q=70"
+    },
+    {
+      "brand": "Budieggs",
+      "title": "Shoe",
+      "url": "https://www.flipkart.com/budieggs-shoe-cleaner-wipes-all-shoes-1-pack-80-pcs-canvas-leather-patent-sports-synthetic-leather-cleaner/p/itmba1c63b35b845?pid=SPMHCZDJTGFXFNZW&lid=LSTSPMHCZDJTGFXFNZWSIJHTD&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_8&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.SPMHCZDJTGFXFNZW.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 47,
+      "mrp": 39988,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/e/u/b/80-shoe-cleaner-shoe-wipes-for-all-shoes-1-pack-of-80-pcs-1-original-imahdy6hk96xhhfy.jpeg?q=70"
+    },
+    {
+      "brand": "Moxtiza",
+      "title": "Natural",
+      "url": "https://www.flipkart.com/moxtiza-natural-sneaker-shoe-cleaner-wipes-1-packs-80-sports/p/itm53372b360359a?pid=SPMGPYC7BHKTM3JE&lid=LSTSPMGPYC7BHKTM3JEGKSNND&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_9&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.SPMGPYC7BHKTM3JE.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 47,
+      "mrp": 39988,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/n/y/v/1-shoe-cleaner-wipes-shoe-wipes-quickly-remove-dirt-stains-original-imagpybxehdtpjft.jpeg?q=70"
+    },
+    {
+      "brand": "Budieggs",
+      "title": "Portable",
+      "url": "https://www.flipkart.com/budieggs-portable-sneakers-cleaner-shoe-wipes-quickly-remove-dirt-stains-canvas-leather-patent-synthetic-sports/p/itmbb5a4397c2ed1?pid=SPMHCZEEW2GTXPW7&lid=LSTSPMHCZEEW2GTXPW7POM34X&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_11&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.SPMHCZEEW2GTXPW7.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 39987,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shoe-polish-cream/v/j/q/250-black-shoe-stain-remover-solution-2-cleaner-bholu-original-imagzecbbyyfjgjb.jpeg?q=70"
+    },
+    {
+      "brand": "Shrisakumbh",
+      "title": "Natural",
+      "url": "https://www.flipkart.com/shrisakumbh-natural-sneaker-shoe-cleaner-wet-wipes-shoes-white/p/itmbc2bcbf6f1342?pid=BDRHCJT9FPDKFGGH&lid=LSTBDRHCJT9FPDKFGGHQZJGD0&marketplace=FLIPKART&store=osp%2Fcil&srno=b_1_12&otracker=browse&fm=organic&iid=01dba715-4c5e-4c19-ba3a-7ff26e2c9c1a.BDRHCJT9FPDKFGGH.SEARCH&ppt=None&ppn=None&ssid=srx9a6moyo0000001798790287617&ov_redirect=true",
+      "discount": 100,
+      "salePrice": 50,
+      "mrp": 40287,
+      "image": "https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-shoe-polish-cream/h/v/x/100-new-shoe-cleaning-wipes-1-cleaner-knocknew-original-imah3wzc7njprzuv.jpeg?q=70"
     }
   ],
   "seeded": true,
